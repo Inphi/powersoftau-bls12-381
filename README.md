@@ -46,7 +46,7 @@ _Contents:_
 
 ## Ceremony progress
 
-The file to contribute to is the one of the last row. **The next contribution is 0008.**
+The file to contribute to is the one of the last row. **The next contribution is 0009.**
 
 | ID | Participant | Public key | Attestation | File |
 |:-:|-|-|-|-|
@@ -58,6 +58,7 @@ The file to contribute to is the one of the last row. **The next contribution is
 | 0005 | Oleksandr Brezhniev | [SSH ECDSA-P521 A1kkcykC](https://api.github.com/users/OBrezhniev/ssh_signing_keys) | [0005_oleksandr_brezhniev](./0005_oleksandr_brezhniev/README.md) | `pot28_bls12381_0005.ptau` |
 | 0006 | mandrigin | [GPG 4A22807C22594963](https://github.com/mandrigin.gpg) | [0006_mandrigin](./0006_mandrigin/README.md) | `pot28_bls12381_0006.ptau` |
 | 0007 | Moven Tsai | [SSH ED25519 /vfpw11G](https://github.com/moven0831.keys) | [0007_moven](./0007_moven/README.md) | `pot28_bls12381_0007.ptau` |
+| 0008 | Xavier Pinsach | [SSH ED25519 p6UGvlaF](https://api.github.com/users/xavi-pinsach/ssh_signing_keys) | [0008_xavier_pinsach](./0008_xavier_pinsach/README.md) | `pot28_bls12381_0008.ptau` |
 
 The folder of each contribution has the attestation of its participant, the hashes of the
 contribution and the log of its verification.
