@@ -145,7 +145,7 @@ contribution, on the CPU or on an NVIDIA GPU. With the same randomness it writes
 file as snarkjs, byte for byte. It is a first version and it has not been audited by a
 third party; like every contribution, yours is verified by the coordinator with snarkjs.
 
-It needs Linux on x86-64, Rust 1.85 or later (<https://rustup.rs>) and a C compiler. To use
+It needs Linux on x86-64, Rust 1.88 or later (<https://rustup.rs>) and a C compiler. To use
 a GPU it also needs the CUDA toolkit (`nvcc` on the `PATH`) and 1.2 GB of free GPU memory.
 It has run on one GPU model only, an RTX 5090: if it does not build or does not run on
 yours, use it without the GPU.
@@ -157,7 +157,7 @@ the option `--allow-swap` ([step 3](#3-run-your-contribution)).
 ```bash
 git clone https://github.com/0xPolygonHermez/ptau-bls12-381-contribute.git
 cd ptau-bls12-381-contribute
-git checkout -q v0.1.0    # the version this ceremony uses
+git checkout -q v0.2.0    # the version this ceremony uses
 git rev-parse HEAD        # write it down for your attestation
 ```
 
@@ -327,9 +327,12 @@ case the upload has to be repeated.
 
 Instead of the new `.ptau` file you can send a *response* file. It holds the same
 contribution with the points compressed, so the upload is 77.3 GB instead of 154.6 GB.
-It needs more disk (390 GB), because the *challenge* file has to be written first, and
-snarkjs for the first command. The coordinator then needs about 4 more hours to build the
-`.ptau` file from your response.
+It needs more disk (390 GB), because the *challenge* file has to be written first. The
+coordinator then builds the `.ptau` file from your response: 10 more minutes with
+ptau-native on a GPU, about 4 hours with snarkjs
+([timings](./COORDINATOR.md#reference-timings)).
+
+With snarkjs (option 1):
 
 ```bash
 snarkjs powersoftau export challenge pot28_bls12381_NNNN.ptau challenge_MMMM
@@ -337,13 +340,21 @@ snarkjs powersoftau challenge contribute bls12-381 challenge_MMMM response_MMMM_
 b2sum challenge_MMMM response_MMMM_yourname
 ```
 
-The second command asks for the random text, as in step 3. Run it without `-v`: with
-that option it prints millions of lines. With ptau-native the second command is:
+Run the second command without `-v`: with that option snarkjs prints millions of lines.
+
+With ptau-native (option 2):
 
 ```bash
+./ptau-bls12-381-contribute/target/release/ptau-native powersoftau export challenge pot28_bls12381_NNNN.ptau challenge_MMMM
 ulimit -l unlimited
 ./ptau-bls12-381-contribute/target/release/ptau-native powersoftau challenge contribute bls12381 challenge_MMMM response_MMMM_yourname --gpu
+b2sum challenge_MMMM response_MMMM_yourname
 ```
+
+Without a GPU, leave `--gpu` out. The first command uses no secret and no GPU, and takes a
+few minutes.
+
+With either program, the second command asks for the random text, as in step 3.
 
 The hash of `challenge_MMMM` is the *Next Challenge Hash* of contribution `NNNN` (for the
 first contribution, the *First Contribution Hash* of the
