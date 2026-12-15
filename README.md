@@ -46,7 +46,7 @@ _Contents:_
 
 ## Ceremony progress
 
-The file to contribute to is the one of the last row. **The next contribution is 0006.**
+The file to contribute to is the one of the last row. **The next contribution is 0008.**
 
 | ID | Participant | Public key | Attestation | File |
 |:-:|-|-|-|-|
@@ -56,6 +56,8 @@ The file to contribute to is the one of the last row. **The next contribution is
 | 0003 | Eduardo Antuña Díez | [SSH ED25519 yyJdhGVa](https://github.com/eduadiez.keys) | [0003_eduadiez](./0003_eduadiez/README.md) | `pot28_bls12381_0003.ptau` |
 | 0004 | Vikas Rushi | [SSH ED25519 mHblcAKz](https://github.com/0xvikasrushi.keys) | [0004_vikas_rushi](./0004_vikas_rushi/README.md) | `pot28_bls12381_0004.ptau` |
 | 0005 | Oleksandr Brezhniev | [SSH ECDSA-P521 A1kkcykC](https://api.github.com/users/OBrezhniev/ssh_signing_keys) | [0005_oleksandr_brezhniev](./0005_oleksandr_brezhniev/README.md) | `pot28_bls12381_0005.ptau` |
+| 0006 | mandrigin | [GPG 4A22807C22594963](https://github.com/mandrigin.gpg) | [0006_mandrigin](./0006_mandrigin/README.md) | `pot28_bls12381_0006.ptau` |
+| 0007 | Moven Tsai | [SSH ED25519 /vfpw11G](https://github.com/moven0831.keys) | [0007_moven](./0007_moven/README.md) | `pot28_bls12381_0007.ptau` |
 
 The folder of each contribution has the attestation of its participant, the hashes of the
 contribution and the log of its verification.
