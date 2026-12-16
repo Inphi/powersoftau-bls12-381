@@ -157,7 +157,7 @@ the option `--allow-swap` ([step 3](#3-run-your-contribution)).
 ```bash
 git clone https://github.com/0xPolygonHermez/ptau-bls12-381-contribute.git
 cd ptau-bls12-381-contribute
-git checkout -q v0.2.0    # the version this ceremony uses
+git checkout -q v0.3.0    # the version this ceremony uses
 git rev-parse HEAD        # write it down for your attestation
 ```
 

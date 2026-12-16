@@ -53,7 +53,7 @@ snarkjs powersoftau prepare phase2 pot28_bls12381_NNNN_beacon.ptau pot28_bls1238
 ```
 
 With ptau-native, v0.3.0 or later, built as in
-[step 1 of the README](./README.md#option-2-ptau-native) with `git checkout -q v0.3.0`:
+[step 1 of the README](./README.md#option-2-ptau-native):
 
 ```bash
 ./ptau-bls12-381-contribute/target/release/ptau-native powersoftau prepare phase2 pot28_bls12381_NNNN_beacon.ptau pot28_bls12381_NNNN_final.ptau --gpu -v
