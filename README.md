@@ -150,9 +150,9 @@ a GPU it also needs the CUDA toolkit (`nvcc` on the `PATH`) and 1.2 GB of free G
 It has run on one GPU model only, an RTX 5090: if it does not build or does not run on
 yours, use it without the GPU.
 
-It also builds and runs on macOS, on the CPU, where it has been tried at a small power
-only. Its protections of the secret in memory exist on Linux only: on macOS it runs with
-the option `--allow-swap` ([step 3](#3-run-your-contribution)).
+It also builds and runs on macOS, on the CPU: contributions 0004 and 0006 of this ceremony
+were made there. Its protections of the secret in memory exist on Linux only: on macOS it
+runs with the option `--allow-swap` ([step 3](#3-run-your-contribution)).
 
 ```bash
 git clone https://github.com/0xPolygonHermez/ptau-bls12-381-contribute.git
