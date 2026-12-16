@@ -12,7 +12,7 @@
 
 **Device:** MacBook Pro, Apple M5 (10-core CPU), 24 GB memory, macOS 27.3 (arm64)
 
-**Software:** ptau-native v0.1.0, commit f3c062e6d6c1843932e9e91f83831daef23b2420, built with Rust 1.97.1, CPU (no `--gpu`)
+**Software:** ptau-native v0.1.0, commit f3c062e6d6c1843932e9e91f83831daef23b2420, built with Rust 1.97.1, CPU (no `--gpu`), run with `--allow-swap` (macOS)
 
 **Entropy sources:** The text entered at the entropy prompt was taken from a recent Ethereum block hash
 
